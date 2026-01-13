@@ -15,7 +15,7 @@ export const Seo = ({title, description}: Props)=> {
           name="description"
           content={description}
         />
-        <link rel="icon" href="/favicon.ico" />
+          <link rel="icon" href="/favicon.ico" />
       </Head>
     </>
   );
